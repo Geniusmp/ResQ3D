@@ -1,4 +1,5 @@
 # ResQ3D
+<<<<<<< HEAD
 
 ResQ3D is a local, browser-based disaster preparedness simulator for the Computer Graphics and Virtual Reality laboratory. It uses procedural Three.js geometry and generated Web Audio cues; it needs no headset, paid API, or external service.
 
@@ -49,3 +50,6 @@ The environment shakes for 8.5 seconds and nearby objects animate. During that p
 5. Reach the marked outdoor assembly area to view time, route, decisions, action completion, hazards, score, and suggestions.
 
 ResQ3D is an educational simulation, not a certified real-world evacuation system. Its procedural scene and simplified collision model are designed for a laboratory demonstration, not building-specific safety planning.
+
+It is a 3D simulation of how to escape buildings in case of emergency situations such as fire breakout or incase of earthquake.
+>>>>>>> 5dcaf611b3421e35da3df00fc6140bba3bbd523f
