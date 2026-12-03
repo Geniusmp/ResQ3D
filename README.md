@@ -1,5 +1,4 @@
 # ResQ3D
-<<<<<<< HEAD
 
 ResQ3D is a local, browser-based disaster preparedness simulator for the Computer Graphics and Virtual Reality laboratory. It uses procedural Three.js geometry and generated Web Audio cues; it needs no headset, paid API, or external service.
 
